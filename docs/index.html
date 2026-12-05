@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAUTIGUARD - Environmental Monitoring</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>NAUTIGUARD</h1>
+        <p>Environmental Hazard Monitoring Dashboard</p>
+        <p>Secure Naval Operations with Edge AI</p>
+    </header>
+
+    <main>
+        <section class="connection-panel">
+            <h2>System Connection</h2>
+            <p>Connection: <span id="connection">CONNECTING...</span></p>
+            <p>Server Status: <span id="serverStatus">WAITING</span></p>
+            <p id="lastUpdate">Last updated: --</p>
+        </section>
+
+        <section>
+            <h2>Live Sensor Readings</h2>
+
+            <div class="sensor-grid">
+                <div class="sensor-card">
+                    <h3>Temperature</h3>
+                    <p id="temperature">-- °C</p>
+                </div>
+
+                <div class="sensor-card">
+                    <h3>Humidity</h3>
+                    <p id="humidity">-- %</p>
+                </div>
+
+                <div class="sensor-card">
+                    <h3>Gas / Smoke (MQ-2)</h3>
+                    <p id="gas">--</p>
+                </div>
+
+                <div class="sensor-card">
+                    <h3>Flame Detection</h3>
+                    <p id="flame">--</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="status-panel">
+            <h2>Environmental Status</h2>
+            <p id="hazardStatus" class="status-value">WAITING</p>
+            <p id="hazardReason">Waiting for sensor data...</p>
+        </section>
+
+        <section>
+            <h2>Live Sensor Chart</h2>
+            <div class="chart-container">
+                <canvas id="sensorChart" width="900" height="300"></canvas>
+            </div>
+			<p class="legend">
+			    <span class="temperature-key">Red: Temperature</span>
+			    <span class="gas-key">Blue: Gas / Smoke</span>
+			    <span style="color:#d4a000;">Yellow: Flame</span>
+			</p>
+        </section>
+
+        <section>
+            <h2>Alert History</h2>
+
+            <div class="table-container">
+                <table id="alertTable">
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Status</th>
+                            <th>Temperature</th>
+                            <th>Gas</th>
+                            <th>Flame</th>
+                        </tr>
+                    </thead>
+                    <tbody id="alertHistory">
+                        <tr>
+                            <td colspan="5">No alerts recorded yet.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Sensor Data Details</h2>
+            <pre id="sensorData">Waiting for sensor data...</pre>
+        </section>
+    </main>
+
+    <footer>
+        <p>NAUTIGUARD | Edge AI Environmental Monitoring System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
