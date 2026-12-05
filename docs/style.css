@@ -1,0 +1,170 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    color: #17243a;
+}
+
+header {
+    background: #10243e;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin: 0;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin: 8px 0 0;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+h2 {
+    color: #17385d;
+    margin-top: 0;
+}
+
+.connection-panel p {
+    font-weight: bold;
+}
+
+#connection {
+    color: #d97706;
+}
+
+.sensor-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.sensor-card {
+    background: #eaf1f9;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.sensor-card h3 {
+    margin-top: 0;
+    font-size: 16px;
+}
+
+.sensor-card p {
+    font-size: 25px;
+    font-weight: bold;
+    color: #123d69;
+    margin-bottom: 0;
+}
+
+.status-panel {
+    text-align: center;
+}
+
+.status-value {
+    font-size: 28px;
+    font-weight: bold;
+    color: #64748b;
+}
+
+.chart-container {
+    width: 100%;
+    overflow: hidden;
+}
+
+#sensorChart {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #ffffff;
+    border: 1px solid #dce3ec;
+    border-radius: 8px;
+}
+
+.legend {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    font-weight: bold;
+}
+
+.temperature-key {
+    color: red;
+}
+
+.gas-key {
+    color: blue;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #dce3ec;
+    text-align: center;
+}
+
+th {
+    background: #17385d;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f3f6fa;
+}
+
+pre {
+    background: #10243e;
+    color: #d9f2ff;
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    background: #10243e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    .sensor-grid {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 12px;
+    }
+}
